@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Тестування - Варіант 11</title>
+</head>
+<body>
+
+<h2>Перевірка логічної операції І (AND)</h2>
+
+<label>
+    A:
+    <input type="checkbox" id="a">
+</label>
+
+<br><br>
+
+<label>
+    B:
+    <input type="checkbox" id="b">
+</label>
+
+<br><br>
+
+<button ondblclick="checkAND()">
+    Перевірити (подвійний клік)
+</button>
+
+<h3 id="result"></h3>
+
+<script>
+function checkAND() {
+    let a = document.getElementById("a").checked;
+    let b = document.getElementById("b").checked;
+
+    let result = a && b;
+
+    document.getElementById("result").innerHTML =
+        "Результат A І B = " + (result ? 1 : 0);
+}
+</script>
+
+</body>
+</html>
